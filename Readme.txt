@@ -16,9 +16,6 @@ This project provides a minimal, fast, and beginner-friendly way to track budget
 
 ## 🖼️ Screenshots
 
-Add your screenshots in the repository, then update the image paths below:
-
-```markdown
 ![Main Menu](screenshots/main.png)
 ![Budget Input](screenshots/budget.png)
 ![Filepath Entry](screenshots/filepath.png)
@@ -34,5 +31,6 @@ Add your screenshots in the repository, then update the image paths below:
 2. **Run the application**
    ```bash
    python app/main.py
+
 
 
