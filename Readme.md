@@ -15,11 +15,19 @@ This project provides a minimal, fast, and beginner-friendly way to track budget
 ---
 
 ## 🖼️ Screenshots
-
+MAIN MENU
 ![Main Menu](screenshots/main.png)
+
+BUDGET INPUT
 ![Budget Input](screenshots/budget.png)
+
+FILEPATH INPUT
 ![Filepath Entry](screenshots/filepath.png)
+
+EXPENSE ENTRY
 ![Expense Entry](screenshots/add_expense.png)
+
+EXPENSE SUMMARY
 ![Summary Output](screenshots/summary.png)
 
 ## ▶️ How to Run
